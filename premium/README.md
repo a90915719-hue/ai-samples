@@ -3,9 +3,19 @@
 숨고·크몽·직접 영업에 바로 쓰는 업종별 원페이지 시안 3종입니다.
 모두 **그대로 배포해서 쓸 수 있는 HTML·CSS·JS**이고, 외부 라이브러리가 없습니다.
 
+**배포 주소 (2026-11-30 게시)**
+- 3종 소개·가격: https://a90915719-hue.github.io/ai-samples/premium/
+- 숨고 제출용(연락처 없음): https://a90915719-hue.github.io/ai-samples/premium/index-soomgo.html
+- ① 병원: https://a90915719-hue.github.io/ai-samples/premium/clinic/
+- ② 전문직: https://a90915719-hue.github.io/ai-samples/premium/pro/
+- ③ 로컬: https://a90915719-hue.github.io/ai-samples/premium/local/
+
+GitHub `a90915719-hue/ai-samples` 저장소의 `premium/` 폴더가 원본입니다 (커밋 `cddf28e`).
+
 ```
 premium-web-kit/
 ├─ index.html               ← 3종 소개·가격·문의 (영업용 대표 페이지)
+├─ index-soomgo.html        ← 숨고 제출용 (외부 연락 버튼 제거)
 ├─ clinic/                  ← ① 병원·한의원·클리닉 (화이트 + 딥그린)
 ├─ pro/                     ← ② 노무·세무·법무·컨설팅 (아이보리 + 잉크, 에디토리얼)
 ├─ local/                   ← ③ 미용실·카페·공방 (크림 + 테라코타)
