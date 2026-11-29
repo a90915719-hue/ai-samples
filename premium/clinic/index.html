@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>온유한의원 — 천천히 되찾는 하루 | 병원·한의원 프리미엄 홈페이지 시안</title>
+<meta name="description" content="천안 불당동 온유한의원. 진찰과 상담을 먼저 하는 한방 진료. 병원·한의원 업종 프리미엄 홈페이지 시안입니다.">
+<meta name="theme-color" content="#0E2E25">
+<meta property="og:title" content="온유한의원 — 천천히 되찾는 하루">
+<meta property="og:description" content="진찰과 상담을 먼저 하는 한방 진료. 병원·한의원 프리미엄 홈페이지 시안.">
+<meta property="og:type" content="website">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17211c; --deep:#0e2e25; --green:#1c4b3c; --green-2:#2b6152;
+  --sage:#8fa396; --sage-l:#dfe6df; --brass:#b08d57; --brass-l:#e8dcc6;
+  --paper:#f7f5ef; --paper-2:#efece2; --white:#fff;
+  --line:rgba(23,33,28,.13); --line-d:rgba(247,245,239,.22);
+  --serif:"Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo",serif;
+  --sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;
+  --pad:clamp(20px,5.2vw,68px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;letter-spacing:-.01em;word-break:keep-all}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.03em;margin:0;line-height:1.22}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--green);font-weight:700}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--brass)}
+.samplebar{background:#1b2a23;color:#e9e3d4;font-size:11.5px;letter-spacing:.14em;text-align:center;padding:7px 14px;text-transform:uppercase}
+.samplebar b{color:#fff;font-weight:700}
+/* header */
+[data-header]{position:sticky;top:0;z-index:60;transition:background .3s,box-shadow .3s,backdrop-filter .3s}
+[data-header] .bar{display:flex;align-items:center;gap:32px;height:78px}
+[data-header].scrolled{background:rgba(247,245,239,.92);backdrop-filter:saturate(1.4) blur(14px);box-shadow:0 1px 0 var(--line)}
+.logo{font-family:var(--serif);font-size:20px;font-weight:700;letter-spacing:-.02em;display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo .dot{width:26px;height:26px;border-radius:50%;border:1px solid var(--green);display:grid;place-items:center}
+.logo .dot::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--green)}
+[data-nav]{display:flex;gap:30px;font-size:15px;font-weight:600;color:#33413a}
+[data-nav] a{position:relative;padding:4px 0}
+[data-nav] a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:1px;background:var(--green);transition:right .3s}
+[data-nav] a:hover::after{right:0}
+.hbtn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;border-radius:999px;padding:12px 22px;font-size:14.5px;font-weight:700;border:1px solid var(--green);transition:.25s}
+.hbtn:hover{background:var(--deep);transform:translateY(-1px)}
+.hbtn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.hbtn.ghost:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+[data-nav-toggle]{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;font-size:16px;cursor:pointer}
+/* hero */
+.hero{padding:clamp(28px,5vw,64px) 0 clamp(34px,6vw,80px)}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(2.3rem,4.5vw,4.15rem);line-height:1.16;margin:22px 0 24px}
+.hero h1 em{font-style:normal;position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:-2px;right:-2px;bottom:6px;height:10px;background:var(--brass-l);opacity:.55;z-index:-1}
+.hero .lead{font-size:clamp(1rem,1.35vw,1.16rem);color:#3d4a43;max-width:33em}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:16px 28px;border-radius:999px;font-size:15.5px;font-weight:700;border:1px solid transparent;cursor:pointer;transition:.25s;font-family:var(--sans)}
+.btn.solid{background:var(--green);color:#fff}
+.btn.solid:hover{background:var(--deep);transform:translateY(-2px);box-shadow:0 12px 26px rgba(14,46,37,.22)}
+.btn.line{border-color:var(--line);color:var(--ink);background:transparent}
+.btn.line:hover{border-color:var(--ink);background:#fff}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.hero-meta{display:flex;gap:26px;margin-top:44px;padding-top:24px;border-top:1px solid var(--line);flex-wrap:wrap}
+.hero-meta div{font-size:13.5px;color:#5d6a62}
+.hero-meta b{display:block;font-family:var(--serif);font-size:20px;color:var(--ink);font-weight:600;letter-spacing:-.02em;margin-bottom:2px}
+.hero-visual{position:relative}
+.hero-visual .frame{position:relative;border-radius:240px 240px 4px 4px;overflow:hidden;box-shadow:0 30px 70px rgba(14,46,37,.18);aspect-ratio:4/5}
+.hero-visual .frame img{width:100%;height:100%;object-fit:cover}
+.hero-visual .frame::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.hero-visual .outline{position:absolute;inset:-14px -14px 14px 14px;border:1px solid var(--brass);border-radius:250px 250px 4px 4px;opacity:.55;pointer-events:none}
+.hero-visual .cap{position:absolute;left:-26px;bottom:26px;background:var(--white);padding:16px 20px;border-radius:2px;box-shadow:0 16px 40px rgba(14,46,37,.16);max-width:230px}
+.hero-visual .cap b{font-family:var(--serif);font-size:15px;display:block;margin-bottom:4px}
+.hero-visual .cap span{font-size:12.5px;color:#6b776f;line-height:1.5;display:block}
+/* infobar */
+.infobar{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.infobar .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.infobar .cell{padding:26px 30px 26px 0;display:flex;gap:14px;align-items:flex-start}
+.infobar .cell + .cell{padding-left:30px;border-left:1px solid var(--line)}
+.infobar .k{font-size:11.5px;letter-spacing:.18em;color:var(--brass);font-weight:700;text-transform:uppercase;margin-bottom:6px}
+.infobar .v{font-size:15px;font-weight:600;line-height:1.55}
+.infobar .v small{display:block;font-weight:400;color:#6b776f;font-size:13px}
+/* sections */
+section{padding:clamp(60px,9vw,120px) 0}
+.sec-head{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:end;margin-bottom:clamp(34px,5vw,64px)}
+.sec-head h2{font-size:clamp(1.85rem,3.2vw,2.9rem);margin-top:16px}
+.sec-head .desc{color:#4a574f;font-size:16px;max-width:36em}
+.num{font-family:var(--serif);font-size:13px;letter-spacing:.2em;color:var(--brass);font-weight:600}
+/* philosophy */
+.philo{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.philo article{padding:36px 34px 8px 0;position:relative}
+.philo article + article{padding-left:34px;border-left:1px solid var(--line)}
+.philo h3{font-size:1.32rem;margin-bottom:12px}
+.philo p{font-size:15px;color:#4a574f}
+.philo .n{font-family:var(--serif);font-size:12.5px;letter-spacing:.16em;color:var(--sage);display:block;margin-bottom:26px}
+/* care */
+.care-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.care-item{background:var(--paper);padding:34px 30px 32px;transition:background .3s,transform .3s}
+.care-item:hover{background:var(--white)}
+.care-item .ic{width:44px;height:44px;margin-bottom:22px;color:var(--green)}
+.care-item .ic svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.care-item h3{font-size:1.14rem;margin-bottom:8px}
+.care-item p{font-size:14.5px;color:#54615a;line-height:1.65}
+.care-note{margin-top:22px;font-size:12.5px;color:#8a948d}
+/* doctor */
+.doc{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,72px);align-items:center}
+.doc-img{position:relative}
+.doc-img img{border-radius:3px;aspect-ratio:4/4.3;object-fit:cover;width:100%;height:auto;position:relative;z-index:1}
+.doc-img::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--brass);opacity:.45;border-radius:3px;z-index:0}
+.doc h3{font-size:clamp(1.5rem,2.4vw,2.1rem);margin-bottom:6px}
+.doc .role{color:var(--brass);font-size:13.5px;font-weight:700;letter-spacing:.06em;margin-bottom:24px}
+.doc blockquote{margin:0 0 26px;padding-left:20px;border-left:2px solid var(--brass-l);font-family:var(--serif);font-size:1.14rem;line-height:1.75;color:#2c3a32}
+.doc ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.doc li{font-size:14.5px;color:#4a574f;padding-left:16px;position:relative}
+.doc li::before{content:"";position:absolute;left:0;top:11px;width:5px;height:5px;border-radius:50%;background:var(--sage)}
+.doc .team{margin-top:28px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:#5d6a62}
+.doc .team b{color:var(--ink)}
+/* quote band */
+.qband{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(40px,6vw,72px) 0}
+.qband .inner{display:grid;grid-template-columns:.42fr .58fr;gap:clamp(24px,4vw,60px);align-items:center}
+.qband img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.qband blockquote{margin:0;font-family:var(--serif);font-size:clamp(1.15rem,2vw,1.6rem);line-height:1.7;color:#25332c;letter-spacing:-.02em}
+.qband cite{display:block;margin-top:16px;font-family:var(--sans);font-size:12.5px;font-style:normal;color:var(--muted);letter-spacing:.04em}
+@media (max-width:760px){.qband .inner{grid-template-columns:1fr}.qband img{aspect-ratio:16/9}}
+/* hours (dark) */
+.hours{background:var(--deep);color:#eef1ea;padding:clamp(64px,9vw,116px) 0}
+.hours .eyebrow{color:#c9d6c9}
+.hours .eyebrow::before{background:var(--brass)}
+.hours h2{color:#fff}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(34px,5vw,76px);margin-top:52px;align-items:start}
+.table{width:100%;border-collapse:collapse;font-size:15.5px}
+.table caption{text-align:left;font-size:12px;letter-spacing:.2em;color:#a9bdae;margin-bottom:12px;text-transform:uppercase}
+.table th,.table td{padding:15px 0;border-bottom:1px solid var(--line-d);text-align:left;font-weight:500}
+.table th{width:38%;color:#cdd8ce;font-weight:500}
+.table td{color:#fff}
+.table .off{color:#8fa396}
+.hours .note{font-size:13px;color:#a9bdae;margin-top:18px;line-height:1.7}
+.before{list-style:none;margin:36px 0 0;padding:24px 0 0;border-top:1px solid var(--line-d);display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.before li{font-size:12.5px;color:#a9bdae;line-height:1.5}
+.before b{display:block;color:#fff;font-size:14px;font-weight:600;margin-bottom:4px}
+.visit{background:rgba(255,255,255,.045);border:1px solid var(--line-d);border-radius:4px;padding:clamp(22px,3vw,32px)}
+.visit h3{color:#fff;font-size:1.15rem;margin-bottom:16px}
+.visit dl{margin:0;display:grid;grid-template-columns:74px 1fr;gap:12px 10px;font-size:14.5px}
+.visit dt{color:#a9bdae}
+.visit dd{margin:0;color:#f2f4ee}
+.map{margin-top:20px;border:1px solid var(--line-d);border-radius:3px;overflow:hidden;background:#123a2f}
+.map svg{display:block;width:100%;height:auto}
+.map-cap{font-size:11.5px;color:#9db1a3;padding:8px 12px;border-top:1px solid var(--line-d);display:flex;justify-content:space-between}
+/* faq */
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:26px 44px 26px 0;font-family:var(--serif);font-size:1.06rem;font-weight:600;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:34px;width:11px;height:11px;border-right:1.5px solid var(--green);border-bottom:1.5px solid var(--green);transform:rotate(45deg);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(-135deg);top:38px}
+.faq .a{padding:0 44px 28px 0;color:#4a574f;font-size:15px;line-height:1.8}
+/* book */
+.book{background:var(--paper-2)}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:start}
+.book h2{font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:18px}
+.book .lead{color:#4a574f;margin-bottom:28px}
+.book .lines{display:grid;gap:14px;font-size:14.5px;color:#4a574f}
+.book .lines b{color:var(--ink)}
+form.demo{background:var(--white);padding:clamp(24px,3vw,34px);border-radius:4px;box-shadow:0 20px 50px rgba(14,46,37,.08)}
+form.demo label{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:#5d6a62;margin-bottom:7px}
+form.demo .field{margin-bottom:16px}
+form.demo input,form.demo textarea,form.demo select{width:100%;border:1px solid var(--line);border-radius:2px;padding:13px 14px;font:inherit;font-size:15px;background:#fdfcf8;color:var(--ink)}
+form.demo input:focus,form.demo textarea:focus,form.demo select:focus{outline:none;border-color:var(--green);background:#fff}
+form.demo textarea{min-height:88px;resize:vertical}
+form.demo .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form.demo .agree{display:flex;gap:9px;align-items:flex-start;font-size:12.5px;color:#6b776f;margin:6px 0 18px;line-height:1.55}
+form.demo .agree input{width:auto;margin-top:3px}
+form.demo button{width:100%}
+.demo-msg{margin-top:14px;font-size:13px;color:var(--green);background:#eef3ed;padding:12px 14px;border-radius:2px;line-height:1.6}
+/* cta */
+.cta{background:var(--green);color:#fff;padding:clamp(56px,8vw,96px) 0;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:1px solid rgba(255,255,255,.16)}
+.cta::after{content:"";position:absolute;right:40px;bottom:-160px;width:320px;height:320px;border-radius:50%;border:1px solid rgba(255,255,255,.1)}
+.cta .wrap{position:relative;display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}
+.cta h2{font-size:clamp(1.7rem,2.9vw,2.5rem);line-height:1.35;color:#fff}
+.cta p{color:#c9d6c9;font-size:14.5px;margin-top:12px}
+.cta .acts{display:flex;gap:12px;flex-wrap:wrap}
+.cta .btn.solid{background:#fff;color:var(--deep)}
+.cta .btn.solid:hover{background:#f2f4ee;box-shadow:0 12px 26px rgba(0,0,0,.16)}
+.cta .btn.line{border-color:rgba(255,255,255,.4);color:#fff}
+.cta .btn.line:hover{background:rgba(255,255,255,.1);border-color:#fff}
+/* footer */
+footer{background:#0a231c;color:#a9b8ad;font-size:13.5px;padding:56px 0 34px}
+footer .top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.12)}
+footer .brand{font-family:var(--serif);font-size:19px;color:#fff;margin-bottom:14px;letter-spacing:-.01em}
+footer p{line-height:1.8;font-size:13px}
+footer h4{color:#e6ece4;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 14px;font-family:var(--sans);font-weight:700}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a:hover{color:#fff}
+footer .bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:24px;font-size:12px;color:#7f9086}
+footer .install{background:transparent;border:1px solid rgba(255,255,255,.22);color:#e6ece4;border-radius:999px;padding:9px 16px;font:inherit;font-size:12.5px;cursor:pointer}
+footer .install:hover{border-color:#fff}
+/* reveal */
+[data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1)}
+[data-reveal].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){[data-reveal]{opacity:1;transform:none;transition:none}}
+/* responsive */
+@media (max-width:1080px){
+  .hero-grid,.doc,.book-grid,.hours-grid,.sec-head{grid-template-columns:1fr}
+  .sec-head{gap:18px}
+  .hero-visual{order:-1}
+  .hero-visual .frame{aspect-ratio:16/11;border-radius:160px 160px 3px 3px}
+  .hero-visual .outline{border-radius:170px 170px 3px 3px}
+  .hero-visual .cap{left:auto;right:14px;bottom:-18px}
+  .philo{grid-template-columns:1fr}
+  .philo article{padding:28px 0 26px!important;border-left:0!important;border-bottom:1px solid var(--line)}
+  .care-grid{grid-template-columns:repeat(2,1fr)}
+  .infobar .wrap{grid-template-columns:1fr}
+  .infobar .cell{padding:20px 0!important;border-left:0!important}
+  .infobar .cell + .cell{border-top:1px solid var(--line)}
+  footer .top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  [data-nav]{position:fixed;inset:78px 0 auto;background:var(--paper);flex-direction:column;gap:0;padding:8px var(--pad) 22px;border-bottom:1px solid var(--line);display:none;box-shadow:0 20px 40px rgba(14,46,37,.1)}
+  [data-nav].open{display:flex}
+  [data-nav] a{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+  [data-nav-toggle]{display:block}
+  .hbtn{padding:10px 16px;font-size:13.5px}
+  .hero h1{margin:18px 0 18px}
+  .hero .acts{display:grid;grid-template-columns:1fr;gap:10px}
+  .hero .acts .btn{padding:15px 16px;font-size:14.5px;white-space:nowrap}
+  .hero-meta{gap:18px;margin-top:30px}
+  .hero-meta div{font-size:12.5px}
+  .hero-meta b{font-size:17px}
+  .hero-visual .frame{border-radius:120px 120px 3px 3px}
+  .hero-visual .outline{display:none}
+  .care-grid{grid-template-columns:1fr}
+  .care-item{padding:26px 22px}
+  .cta .wrap{flex-direction:column;align-items:flex-start}
+  .cta .acts{width:100%}
+  .cta .acts .btn{flex:1}
+  form.demo .row2{grid-template-columns:1fr}
+  footer .top{grid-template-columns:1fr}
+  .faq summary{padding:22px 36px 22px 0;font-size:1rem}
+  .faq .a{padding-right:10px}
+}
+html.nav-open{overflow:hidden}
+</style>
+</head>
+<body>
+
+<div class="samplebar">Portfolio sample · <b>예시 브랜드</b>로 제작한 프리미엄 홈페이지 시안</div>
+
+<header data-header>
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot"></span>온유한의원</a>
+    <nav data-nav aria-label="주요 메뉴">
+      <a href="#care">진료 안내</a>
+      <a href="#doctor">의료진</a>
+      <a href="#hours">진료시간</a>
+      <a href="#visit">오시는 길</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </nav>
+    <a class="hbtn" href="#book">진료 예약</a>
+    <button data-nav-toggle aria-label="메뉴 열기" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" style="padding-top:clamp(26px,4vw,56px)">
+    <div class="wrap hero-grid">
+      <div data-reveal>
+        <span class="eyebrow">천안 불당동 · 한방 진료</span>
+        <h1>서두르지 않는 진료,<br><em>천천히</em> 되찾는 하루</h1>
+        <p class="lead">급한 증상 뒤에 있는 이유부터 살핍니다. 진찰과 상담으로 치료 계획을 함께 세우고, 생활 속에서 이어갈 수 있는 방법까지 안내합니다.</p>
+        <div class="acts">
+          <a class="hbtn" href="#book" style="padding:16px 28px;font-size:15.5px">진료 예약하기</a>
+          <a class="btn line" href="#" data-ai-open="진료 시간">AI 안내원에게 묻기
+            <svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+          </a>
+        </div>
+        <div class="hero-meta">
+          <div><b>2인</b>한의사 협진</div>
+          <div><b>6개</b>진료 분야</div>
+          <div><b>예약제</b>대기 시간 최소화</div>
+        </div>
+      </div>
+      <div class="hero-visual" data-reveal>
+        <div class="outline"></div>
+        <div class="frame"><img src="../assets/img/clinic-hero.jpg" alt="온유한의원 접수 공간 — 원목 카운터와 깊은 초록 벽" width="1200" height="1500"></div>
+        <div class="cap"><b>불당동 3층</b><span>채광이 들어오는 조용한 진료 공간</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFO BAR -->
+  <div class="infobar">
+    <div class="wrap">
+      <div class="cell"><div><div class="k">진료시간</div><div class="v">평일 09:00 – 19:00<small>토요일 09:00 – 13:00 · 점심 13:00 – 14:00</small></div></div></div>
+      <div class="cell"><div><div class="k">전화</div><div class="v"><a href="tel:0410000000">041-000-0000</a><small>진료 중에는 예약 후 방문을 권합니다</small></div></div></div>
+      <div class="cell"><div><div class="k">위치</div><div class="v">불당대로 000, 3층<small>건물 지하 주차 1시간 무료</small></div></div></div>
+    </div>
+  </div>
+
+  <!-- 01 철학 -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <span class="num">01 — 진료 철학</span>
+          <h2>한 번의 처방보다<br>오래 가는 습관</h2>
+        </div>
+        <p class="desc">같은 증상이라도 몸이 놓인 조건은 다릅니다. 진찰실에서 충분히 듣고, 지금 할 수 있는 것부터 순서대로 제안합니다.</p>
+      </div>
+      <div class="philo">
+        <article data-reveal><span class="n">壹</span><h3>먼저 듣습니다</h3><p>증상이 시작된 시점, 생활 패턴, 지금 드시는 약까지 확인합니다. 첫 진료는 대화에 충분한 시간을 씁니다.</p></article>
+        <article data-reveal><span class="n">貳</span><h3>설명은 쉽게</h3><p>진단과 치료 계획을 어려운 용어 대신 일상의 말로 설명합니다. 궁금한 점은 언제든 다시 확인하실 수 있습니다.</p></article>
+        <article data-reveal><span class="n">參</span><h3>무리하지 않게</h3><p>필요한 치료만, 감당할 수 있는 범위에서 권합니다. 다음 진료까지 집에서 할 수 있는 일을 함께 정합니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 진료 분야 -->
+  <section id="care" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <span class="num">02 — 진료 분야</span>
+          <h2>여섯 가지 진료</h2>
+        </div>
+        <p class="desc">한방 내과와 침·뜸·부항 진료를 중심으로, 필요한 경우 협진과 검사를 안내합니다.</p>
+      </div>
+      <div class="care-grid" data-reveal>
+        <div class="care-item">
+          <div class="ic"><svg viewBox="0 0 48 48"><path d="M24 40c0-12 6-22 16-26-2 12-7 20-16 26Z"/><path d="M24 40C24 28 18 18 8 14c2 12 7 20 16 26Z"/><path d="M24 40V26"/></svg></div>
+          <h3>첩약 · 보약 상담</h3>
+          <p>체질과 현재 컨디션을 확인한 뒤 처방합니다. 복용 중인 약과의 관계도 함께 살핍니다.</p>
+        </div>
+        <div class="care-item">
+          <div class="ic"><svg viewBox="0 0 48 48"><path d="M24 8v32"/><circle cx="24" cy="14" r="2.4"/><circle cx="24" cy="22" r="2.4"/><circle cx="24" cy="30" r="2.4"/><circle cx="24" cy="38" r="2.4"/><path d="M18 14h-3M30 22h3M18 30h-3M30 38h3"/></svg></div>
+          <h3>추나요법</h3>
+          <p>허리·목·골반의 불균형을 손으로 바로잡는 치료입니다. 진찰 후 적용 여부를 판단합니다.</p>
+        </div>
+        <div class="care-item">
+          <div class="ic"><svg viewBox="0 0 48 48"><path d="M6 26h9l4-9 6 18 4-9h13"/><circle cx="24" cy="24" r="18" opacity=".25"/></svg></div>
+          <h3>통증 · 관절</h3>
+          <p>오래된 어깨·무릎 통증을 침과 한약으로 관리합니다. 필요하면 영상 검사를 권합니다.</p>
+        </div>
+        <div class="care-item">
+          <div class="ic"><svg viewBox="0 0 48 48"><circle cx="24" cy="26" r="12"/><path d="M24 14c-2-4-6-6-10-5 1 5 5 8 10 5Zm0 0c2-4 6-6 10-5-1 5-5 8-10 5Z"/><path d="M20 30c2 2 6 2 8 0"/></svg></div>
+          <h3>소화 · 과민성 장</h3>
+          <p>식후 더부룩함, 잦은 복통과 설사·변비를 생활 기록과 함께 살펴 조정합니다.</p>
+        </div>
+        <div class="care-item">
+          <div class="ic"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><path d="M24 8c6 6 6 26 0 32M24 8c-6 6-6 26 0 32"/><path d="M9 18h30M9 30h30" opacity=".5"/></svg></div>
+          <h3>여성 · 생리</h3>
+          <p>생리통, 냉증, 산후 회복을 다룹니다. 편안한 상담을 위해 여성 진료실을 따로 운영합니다.</p>
+        </div>
+        <div class="care-item">
+          <div class="ic"><svg viewBox="0 0 48 48"><path d="M24 6 39 13v11c0 9-6 15-15 18-9-3-15-9-15-18V13Z"/><path d="M17 25l5 5 10-11"/></svg></div>
+          <h3>교통사고 후유증</h3>
+          <p>사고 후 나타나는 목·허리 결림과 두통을 진찰합니다. 보험 청구 서류도 안내해 드립니다.</p>
+        </div>
+      </div>
+      <p class="care-note">진료 내용과 비용은 진찰 결과에 따라 달라질 수 있으며, 비급여 항목은 진료 전에 안내드립니다.</p>
+    </div>
+  </section>
+
+
+  <!-- QUOTE -->
+  <div class="qband">
+    <div class="wrap inner" data-reveal>
+      <img src="../assets/img/clinic-detail.jpg" alt="진료실 한 켠 — 접힌 수건과 다기" width="1122" height="1402" loading="lazy">
+      <div>
+        <blockquote>“치료는 병원에서 하고, 회복은 생활에서 됩니다.<br>그래서 처방보다 생활을 먼저 묻습니다.”</blockquote>
+        <cite>김온유 대표원장 · 진료 철학 노트에서</cite>
+      </div>
+    </div>
+  </div>
+
+  <!-- 03 의료진 -->
+  <section id="doctor" style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div><span class="num">03 — 의료진</span><h2>진찰하는 사람</h2></div>
+        <p class="desc">한 명의 원장이 처음부터 끝까지 진료합니다. 담당이 바뀌어도 진료 기록은 그대로 이어집니다.</p>
+      </div>
+      <div class="doc">
+        <div class="doc-img" data-reveal><img src="../assets/img/clinic-doctor.jpg" alt="온유한의원 대표원장 (예시 이미지)" width="1200" height="1380"></div>
+        <div data-reveal>
+          <h3>김온유 대표원장</h3>
+          <div class="role">한의학 박사 · 한방내과 전문의 (예시)</div>
+          <blockquote>“지금 몸이 왜 이런 신호를 보내는지,<br>함께 이해하는 것부터 시작합니다.”</blockquote>
+          <ul>
+            <li>○○대학교 한의학과 졸업 · 한방내과 전공 (예시)</li>
+            <li>前 ○○한방병원 진료과장 (예시)</li>
+            <li>대한한의사협회 정회원 (예시)</li>
+            <li>첩약·추나요법 건강보험 진료 (예시)</li>
+          </ul>
+          <p class="team">함께 진료하는 <b>이서윤 원장</b> — 여성 진료·산후 회복 담당 (예시)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 진료시간 · 오시는 길 -->
+  <section class="hours" id="hours">
+    <div class="wrap">
+      <span class="eyebrow">04 — 진료시간 · 오시는 길</span>
+      <h2 style="margin-top:16px;font-size:clamp(1.85rem,3.2vw,2.9rem)">오시기 전에<br>한 번만 확인해 주세요</h2>
+      <div class="hours-grid">
+        <div data-reveal>
+          <table class="table">
+            <caption>진료 시간표</caption>
+            <tbody>
+              <tr><th>월 · 수 · 금</th><td>09:00 – 19:00</td></tr>
+              <tr><th>화 · 목</th><td>09:00 – 21:00 <span style="color:#a9bdae;font-size:13px">(야간 진료)</span></td></tr>
+              <tr><th>토요일</th><td>09:00 – 13:00</td></tr>
+              <tr><th>점심시간</th><td>13:00 – 14:00</td></tr>
+              <tr><th>일요일 · 공휴일</th><td class="off">휴진</td></tr>
+            </tbody>
+          </table>
+          <p class="note">예약제로 운영합니다. 예약 없이 방문하셔도 진료는 가능하지만, 대기 시간이 길어질 수 있습니다.<br>진료 시간은 사정에 따라 달라질 수 있어 방문 전 전화 확인을 권합니다.</p>
+          <ul class="before">
+            <li><b>신분증</b>건강보험 확인용</li>
+            <li><b>복용 중인 약</b>사진이나 약 봉투</li>
+            <li><b>최근 검사 결과</b>있으시면 함께</li>
+          </ul>
+        </div>
+        <div class="visit" id="visit" data-reveal>
+          <h3>찾아오시는 길</h3>
+          <dl>
+            <dt>주소</dt><dd>충남 천안시 서북구 불당대로 000, 3층 (예시)</dd>
+            <dt>전화</dt><dd><a href="tel:0410000000" style="color:#fff">041-000-0000</a></dd>
+            <dt>주차</dt><dd>건물 지하 주차장 · 진료 시 1시간 무료</dd>
+            <dt>교통</dt><dd>불당동 시내버스 ○○번 하차 후 도보 3분</dd>
+          </dl>
+          <div class="map" aria-label="약도 (시안)">
+            <svg viewBox="0 0 600 300" role="img" aria-label="불당대로 인근 약도">
+              <rect width="600" height="300" fill="#123a2f"/>
+              <g stroke="#2d6153" stroke-width="1">
+                <path d="M0 90h600M0 210h600M150 0v300M420 0v300"/>
+              </g>
+              <g stroke="#3d7767" stroke-width="10" opacity=".55">
+                <path d="M0 150h600"/><path d="M290 0v300"/>
+              </g>
+              <g fill="#1b4a3d">
+                <rect x="20" y="20" width="110" height="55" rx="3"/><rect x="170" y="20" width="100" height="55" rx="3"/>
+                <rect x="450" y="105" width="130" height="80" rx="3"/><rect x="20" y="230" width="150" height="50" rx="3"/>
+                <rect x="330" y="230" width="220" height="50" rx="3"/>
+              </g>
+              <circle cx="290" cy="150" r="26" fill="#b08d57" opacity=".18"/>
+              <circle cx="290" cy="150" r="13" fill="#b08d57"/>
+              <circle cx="290" cy="150" r="5" fill="#0e2e25"/>
+              <text x="312" y="146" fill="#f7f5ef" font-size="15" font-family="sans-serif" font-weight="700">온유한의원</text>
+              <text x="312" y="166" fill="#a9bdae" font-size="12" font-family="sans-serif">불당대로 000, 3층</text>
+            </svg>
+            <div class="map-cap"><span>약도 · 시안</span><span>지도는 실제 위치와 다를 수 있습니다</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 FAQ -->
+  <section id="faq">
+    <div class="wrap" style="max-width:980px">
+      <div class="sec-head" data-reveal style="grid-template-columns:1fr">
+        <div><span class="num">05 — 자주 묻는 질문</span><h2 style="margin-top:14px">방문 전에 많이 물으시는 것</h2></div>
+      </div>
+      <div class="faq" data-reveal>
+        <details open>
+          <summary>예약 없이 가도 진료받을 수 있나요?</summary>
+          <div class="a">가능합니다. 다만 예약 환자가 우선이라 대기 시간이 길어질 수 있습니다. 전화나 홈페이지로 미리 예약하시면 거의 기다리지 않고 진료받으실 수 있습니다.</div>
+        </details>
+        <details>
+          <summary>첫 진료는 얼마나 걸리나요?</summary>
+          <div class="a">상담과 진찰, 치료 계획 설명까지 약 30분 정도를 생각하시면 됩니다. 복용 중인 약이나 최근 검사 결과가 있으면 함께 가져와 주세요.</div>
+        </details>
+        <details>
+          <summary>주차는 어떻게 하나요?</summary>
+          <div class="a">건물 지하 주차장을 이용하시면 되고, 진료를 받으시면 1시간까지 무료입니다. 주차 등록은 접수처에서 도와드립니다.</div>
+        </details>
+        <details>
+          <summary>실비보험 청구 서류를 받을 수 있나요?</summary>
+          <div class="a">진료 후 요청하시면 진료비 영수증과 진료 확인서를 발급해 드립니다. 보험사에서 요구하는 서식이 있으면 함께 가져와 주세요.</div>
+        </details>
+        <details>
+          <summary>비급여 치료비는 미리 알 수 있나요?</summary>
+          <div class="a">진찰 후 치료 계획과 함께 비급여 항목과 금액을 먼저 안내드립니다. 동의하신 뒤에 치료를 진행합니다. 대기실에도 비급여 진료비를 게시하고 있습니다.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section class="book" id="book">
+    <div class="wrap book-grid">
+      <div data-reveal>
+        <span class="num">예약 안내</span>
+        <h2 style="margin-top:14px">오늘, 몸이 보내는<br>신호를 가볍게 넘기지 마세요</h2>
+        <p class="lead">예약을 남겨 주시면 확인 후 순서대로 연락드립니다. 급한 증상은 전화가 가장 빠릅니다.</p>
+        <div class="lines">
+          <div><b>전화 예약</b> · 041-000-0000 (진료 시간 내)</div>
+          <div><b>방문 예약</b> · 불당대로 000, 3층</div>
+          <div><b>AI 안내원</b> · 진료 시간·위치·주차를 말로 물어보세요</div>
+        </div>
+        <div style="margin-top:26px">
+          <a class="btn line" href="#" data-ai-open="진료 시간">AI 안내원 열기</a>
+        </div>
+      </div>
+      <form class="demo" data-demo-form novalidate data-reveal>
+        <div class="field">
+          <label for="c-name">성함</label>
+          <input id="c-name" name="name" type="text" placeholder="홍길동" autocomplete="name">
+        </div>
+        <div class="row2">
+          <div class="field"><label for="c-tel">연락처</label><input id="c-tel" name="tel" type="tel" placeholder="010-0000-0000" autocomplete="tel"></div>
+          <div class="field"><label for="c-when">희망 시간</label><input id="c-when" name="when" type="text" placeholder="예) 12/2 오전"></div>
+        </div>
+        <div class="field">
+          <label for="c-msg">어떤 점이 불편하신가요?</label>
+          <textarea id="c-msg" name="msg" placeholder="간단히 적어 주시면 진료 준비에 도움이 됩니다."></textarea>
+        </div>
+        <label class="agree"><input type="checkbox" id="c-agree"> 개인정보 수집·이용(예약 확인 목적)에 동의합니다.</label>
+        <button class="btn solid" type="submit">예약 문의 남기기</button>
+        <p class="demo-msg" data-demo-msg hidden></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap">
+      <div>
+        <h2>궁금한 건 말로 물어보세요</h2>
+        <p>오른쪽 아래 ‘말로 듣는 AI 안내원’이 진료 시간·위치·주차를 음성으로 안내합니다.</p>
+      </div>
+      <div class="acts">
+        <a class="btn solid" href="tel:0410000000">전화하기</a>
+        <a class="btn line" href="#" data-ai-open>AI 안내원에게 묻기</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <div class="brand">온유한의원</div>
+        <p>충남 천안시 서북구 불당대로 000, 3층 (예시)<br>대표 : 김온유 · 사업자등록번호 : 000-00-00000 (예시)<br>전화 : 041-000-0000</p>
+      </div>
+      <div>
+        <h4>바로가기</h4>
+        <ul>
+          <li><a href="#care">진료 안내</a></li>
+          <li><a href="#doctor">의료진</a></li>
+          <li><a href="#hours">진료시간</a></li>
+          <li><a href="#book">예약 문의</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>고지</h4>
+        <ul>
+          <li><a href="#">비급여 진료비 안내</a></li>
+          <li><a href="#">개인정보처리방침</a></li>
+          <li><button class="install" data-install hidden>1초 앱으로 설치</button></li>
+        </ul>
+        <p data-install-hint hidden style="margin-top:10px;font-size:12px;color:#7f9086">휴대폰 브라우저 메뉴에서 ‘홈 화면에 추가’를 눌러 주세요.</p>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span data-year>2026</span> 온유한의원. All rights reserved.</span>
+      <span>이 페이지는 판매용 시안입니다. 실제 의료 광고는 의료법 제56조에 따라 원장 확인 후 게재합니다.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.AI_ASSISTANT = {
+  name: '온유 AI 안내원',
+  sub: '진료 시간·위치·예약을 음성으로 안내합니다',
+  brand: '온유한의원',
+  hint: '말로 듣는 AI 안내원',
+  teaser: '진료 시간, 말로 물어보세요',
+  greeting: '안녕하세요, 온유한의원입니다. 진료 시간이나 오시는 길, 예약 방법을 말로 물어보시면 바로 안내해 드릴게요.',
+  fallback: '그 부분은 제가 정확히 안내드리기 어려워요. 041-000-0000으로 전화 주시면 접수처에서 바로 확인해 드립니다.',
+  theme: { accent: '#1c4b3c', accentSoft: 'rgba(28,75,60,.10)', ink: '#17211c', paper: '#ffffff' },
+  qa: [
+    { label: '진료 시간', keys: ['진료시간','진료 시간','몇시','몇 시','언제','운영','문여','문 염','시간'], a: '평일은 오전 9시부터 저녁 7시까지 진료합니다. 화요일과 목요일은 밤 9시까지 야간 진료를 하고, 토요일은 오후 1시까지입니다. 점심시간은 1시부터 2시까지이고, 일요일과 공휴일은 휴진입니다.' },
+    { label: '위치·주차', keys: ['위치','어디','주소','주차','찾아','오시는','길'], a: '천안시 서북구 불당대로 000, 3층에 있습니다. 건물 지하 주차장을 이용하시면 진료 시 한 시간까지 무료입니다. 주차 등록은 접수처에서 도와드려요.' },
+    { label: '예약 방법', keys: ['예약','접수','예약하','가도','바로'], a: '전화 041-000-0000으로 예약하시거나, 홈페이지 예약 문의에 남겨 주시면 확인 후 연락드립니다. 예약 없이 방문하셔도 진료는 가능하지만 대기 시간이 길어질 수 있어요.' },
+    { label: '진료 분야', keys: ['진료','과목','치료','한약','추나','다이어트','통증'], a: '첩약과 보약 상담, 추나요법, 통증과 관절, 소화기, 여성 진료, 교통사고 후유증을 진료합니다. 자세한 내용은 진료 안내 부분에서 보실 수 있어요.' },
+    { label: '비용·보험', keys: ['비용','가격','얼마','보험','실비','청구','비급여'], a: '비급여 항목은 진찰 후 치료 계획과 함께 금액을 먼저 안내드리고, 동의하신 뒤에 진행합니다. 실비보험 청구에 필요한 서류도 발급해 드립니다.' },
+    { label: '첫 방문 안내', keys: ['처음','첫','신분증','준비','가져'], a: '신분증과 복용 중인 약, 최근 검사 결과가 있으면 가져와 주세요. 첫 진료는 상담과 진찰을 포함해 약 30분 정도 걸립니다.' }
+  ]
+};
+</script>
+<script src="assistant.js" defer></script>
+<script src="ui.js" defer></script>
+</body>
+</html>

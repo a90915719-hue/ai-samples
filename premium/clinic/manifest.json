@@ -1,0 +1,14 @@
+{
+  "name": "온유한의원 — 천천히 되찾는 하루",
+  "short_name": "온유한의원",
+  "description": "천안 불당동 한방 진료 · 진료 예약과 안내",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#0e2e25",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
