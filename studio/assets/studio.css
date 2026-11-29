@@ -555,7 +555,8 @@ footer .tagline{font-family:var(--serif);font-size:14px;color:#cfd2c7;letter-spa
 .ai-foot button svg{width:16px;height:16px}
 .ai-foot .mic.on{background:var(--gold);border-color:var(--gold);color:#fff;animation:mic 1.2s ease-in-out infinite}
 @keyframes mic{50%{transform:scale(1.06)}}
-.ai-sound{position:absolute;right:44px;top:12px;background:none;border:0;color:#9a9e94;cursor:pointer;font-size:11px;letter-spacing:.06em}
+.ai-sound{position:absolute;right:40px;top:50%;transform:translateY(-50%);background:none;border:0;color:#9a9e94;cursor:pointer;font-size:10.5px;letter-spacing:.06em;padding:4px 2px}
+.ai-sound:hover{color:var(--paper)}
 .ai-disclaimer{font-size:10px;color:#8b8f83;text-align:center;padding:6px 12px 9px;background:#fffdf7;line-height:1.5}
 
 /* ---------- 모션 ---------- */
