@@ -9,8 +9,21 @@
   var onScroll = function () {
     if (window.scrollY > 24) header.classList.add('stuck');
     else header.classList.remove('stuck');
+    updateHeaderTheme();
+  };
+  var darkBlocks = document.querySelectorAll('.hero, .dark');
+  var updateHeaderTheme = function () {
+    var probe = 86;
+    var el = document.elementFromPoint(Math.round(window.innerWidth / 2), probe);
+    var dark = false;
+    while (el && el !== document.body) {
+      if (el.classList && (el.classList.contains('dark') || el.classList.contains('hero'))) { dark = true; break; }
+      el = el.parentElement;
+    }
+    header.classList.toggle('on-dark', dark);
   };
   window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', updateHeaderTheme);
   onScroll();
 
   /* ---------- mobile menu ---------- */
@@ -153,6 +166,28 @@
     document.body.removeChild(ta);
   }
 
+
+  /* ---------- free checklist copy ---------- */
+  var checkBtn = document.getElementById('copyCheck');
+  if (checkBtn) {
+    var CHECK_TEXT = [
+      '[홈페이지 맡기기 전 체크리스트 · 결 GYEOL]',
+      '',
+      '1. 첫 화면 3초 — 낯선 사람이 첫 화면만 보고 무엇을 하는 곳인지, 오늘 무엇을 할 수 있는지 알 수 있나요?',
+      '2. 질문 다섯 개 — 주차, 가격, 진료·영업 시간, 예약 방법, 오시는 길에 화면 안에서 답이 되나요?',
+      '3. 연락 두 갈래 — 전화를 못 받는 시간에도 문의가 남는 통로(카톡·폼·예약·AI)가 있나요?',
+      '',
+      '셋 다 예라면 지금 사이트도 충분합니다. 하나라도 아니라면, 그때 이야기하시면 됩니다.',
+      '결 GYEOL — 결은 다르게, 기준은 높게.'
+    ].join('\n');
+    checkBtn.addEventListener('click', function () {
+      var done = function () { checkBtn.textContent = '복사되었습니다'; setTimeout(function () { checkBtn.textContent = '체크리스트 복사'; }, 2200); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(CHECK_TEXT).then(done, function () { fallback(CHECK_TEXT, done); });
+      } else fallback(CHECK_TEXT, done);
+    });
+  }
+
   /* ---------- AI consultant ---------- */
   var panel = document.getElementById('aiPanel');
   var launch = document.getElementById('aiLaunch');
@@ -184,6 +219,8 @@
         : '카카오톡 채널 yang3919로 문의 주시면 확인하는 순서대로 답 드립니다. 아래 문의 칸에서 문구를 만들어 복사해 보내셔도 됩니다.' },
     { k: ['병원', '한의원', '의원', '클리닉'],
       a: '병원은 신뢰가 먼저입니다. 진료 철학과 의료진, 진료 시간, 예약까지를 한 장에 담고, 흰색과 깊은 초록처럼 차분한 색을 씁니다. 쇼룸 첫 번째 시안이 그 예입니다.' },
+    { k: ['체크', '체크리스트', '확인해야'],
+      a: '맡기기 전에 세 가지만 보시면 됩니다. 첫 화면이 3초 안에 설명되는지, 손님이 전화로 묻는 다섯 가지에 화면 안에서 답이 되는지, 전화를 못 받을 때도 문의가 남는지. 하나라도 아니면 무료 시안부터 받아 보세요.' },
     { k: ['유지', '관리', '수정'],
       a: '월 관리 3만 원부터입니다. 호스팅과 도메인 세팅, 월 1회 수정, 백업을 포함합니다. 납품 후 일주일 안의 오류는 무상으로 고쳐 드립니다.' },
     { k: ['호스팅', '도메인', '주소'],
