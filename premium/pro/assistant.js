@@ -158,7 +158,7 @@
   /* ---------- 음성 ---------- */
   var synth = window.speechSynthesis || null;
   var voices = [];
-  var current = null, typeTimer = null, shownChars = 0, fullText = '';
+  var current = null, typeTimer = null, shownChars = 0, fullText = '', lastAnswer = '';
 
   function refreshVoices() {
     if (!synth) return;
@@ -214,6 +214,7 @@
   }
 
   function speak(text, opts) {
+    lastAnswer = text;
     showText(text);
     setState('speaking');
     if (!synth) {
@@ -380,8 +381,7 @@
     if (e.key === 'Escape' && opened) close();
   });
   playBtn.addEventListener('click', function () {
-    var hit = findAnswer(subEl.textContent) || QA[0];
-    speak(hit ? hit.a : GREETING);
+    speak(lastAnswer || GREETING);
   });
   stopBtn.addEventListener('click', stopAll);
 
