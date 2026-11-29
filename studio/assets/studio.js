@@ -280,8 +280,15 @@
   var wantsPlay = false;
 
   function unlock() {
-    /* iOS: 사용자 제스처 안에서 한 번 재생해 두면 이후 재생이 허용됩니다. */
-    Object.keys(CLIPS).forEach(function (k) { player(k); });
+    /* 첫 제스처에서는 첫 인사만 준비합니다(모바일 데이터 절약). */
+    player('intro');
+  }
+
+  var preloaded = false;
+  function preloadRest() {
+    if (preloaded) return;
+    preloaded = true;
+    ['price', 'ai_staff', 'pwa', 'check', 'contact'].forEach(function (k) { player(k); });
   }
 
   function player(key) {
@@ -474,6 +481,7 @@
     } else if (playIntro) {
       playClip('intro');
     }
+    setTimeout(preloadRest, 900);
     setTimeout(function () { if (input) input.focus(); }, 320);
   }
 
