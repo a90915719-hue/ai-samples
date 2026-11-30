@@ -179,6 +179,7 @@ h3{font-size:clamp(19px,1.9vw,23px);line-height:1.45}
   font-size:clamp(42px,6.4vw,84px);line-height:1.1;letter-spacing:-.045em;margin:22px 0 0;
 }
 .hero h1 .l2{color:var(--gold)}
+.hero h1 .em{font-style:normal;font-size:.54em;margin-right:.12em;vertical-align:.10em;letter-spacing:0}
 .hero .sub{
   font-family:var(--serif);font-size:clamp(15px,1.5vw,19px);color:var(--ink-2);
   margin-top:26px;padding-left:18px;border-left:1px solid var(--gold-2);line-height:1.7;
