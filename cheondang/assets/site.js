@@ -114,6 +114,7 @@
   function toggle(btn) {
     var src = btn.getAttribute('data-audio');
     if (!src) return;
+    stopPet();                       /* 하키·양양 소리와 겹치지 않게 */
     if (current === src) {
       if (audio.paused) {
         var p = audio.play();
@@ -175,6 +176,121 @@
       paint();
     });
   }
+
+  /* ---------- pet voices (하키 · 양양) ----------
+     말풍선을 누르면 멍멍 / 야옹 + 인사가 재생됩니다.
+     지우의 안내 음성과는 절대 겹치지 않도록 서로 멈춰 줍니다. */
+  var petBtns = $$('[data-sound]');
+  var petPlayers = {};
+  var petNow = null;
+
+  petBtns.forEach(function (b) {
+    var src = b.getAttribute('data-sound');
+    if (!src || petPlayers[src]) return;
+    var el = new Audio();
+    el.preload = 'auto';
+    el.src = src;
+    el.addEventListener('ended', function () {
+      if (petNow && petNow.el === el) { petNow = null; paintPet(); }
+    });
+    el.addEventListener('error', function () {
+      if (petNow && petNow.el === el) { petNow = null; paintPet(); }
+    });
+    petPlayers[src] = el;
+  });
+
+  function paintPet() {
+    petBtns.forEach(function (b) {
+      var on = !!petNow && b.getAttribute('data-sound') === petNow.src;
+      b.classList.toggle('is-playing', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function stopPet() {
+    if (!petNow) return;
+    var el = petNow.el;
+    el.pause();
+    try { el.currentTime = 0; } catch (e) { /* noop */ }
+    petNow = null;
+    paintPet();
+  }
+
+  function stopGuide() {
+    if (!current) return;
+    try { audio.pause(); audio.currentTime = 0; } catch (e) { /* noop */ }
+    current = null;
+    if (dockBar) dockBar.style.width = '0%';
+    hideDock();
+    paint();
+  }
+
+  function popBubble(btn) {
+    btn.classList.remove('is-pop');
+    void btn.offsetWidth;
+    btn.classList.add('is-pop');
+    setTimeout(function () { btn.classList.remove('is-pop'); }, 620);
+  }
+
+  petBtns.forEach(function (btn) {
+    var src = btn.getAttribute('data-sound');
+    var el = petPlayers[src];
+    if (!el) return;
+    btn.addEventListener('click', function () {
+      stopGuide();                   /* 지우 안내 음성이 재생 중이면 먼저 멈춤 */
+      Object.keys(petPlayers).forEach(function (k) {
+        var o = petPlayers[k];
+        if (o === el) return;
+        o.pause();
+        try { o.currentTime = 0; } catch (e) { /* noop */ }
+      });
+      try { el.currentTime = 0; } catch (e) { /* noop */ }
+      petNow = { el: el, src: src };
+      paintPet();
+      popBubble(btn);
+      var pr = el.play();
+      if (pr && pr.catch) pr.catch(function () { petNow = null; paintPet(); });
+    });
+  });
+
+  /* ---------- room photo lightbox ---------- */
+  (function () {
+    var box = $('#shotbox');
+    var img = $('#shotboxImg');
+    var cap = $('#shotboxCap');
+    var shots = $$('[data-shot]');
+    if (!box || !img || !shots.length) return;
+    var lastFocus = null;
+
+    function openShot(btn) {
+      var thumb = btn.querySelector('img');
+      lastFocus = btn;
+      img.setAttribute('src', btn.getAttribute('data-shot'));
+      img.setAttribute('alt', thumb ? thumb.getAttribute('alt') || '' : '');
+      if (cap) cap.textContent = btn.getAttribute('data-cap') || '';
+      box.classList.add('on');
+      box.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeShot() {
+      if (!box.classList.contains('on')) return;
+      box.classList.remove('on');
+      box.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+
+    shots.forEach(function (btn) {
+      btn.addEventListener('click', function () { openShot(btn); });
+    });
+    box.addEventListener('click', function (e) { if (e.target === box) closeShot(); });
+    var sx = $('#shotboxX');
+    if (sx) sx.addEventListener('click', closeShot);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeShot();
+    });
+  })();
 
   /* ---------- hero 3D showcase ---------- */
   (function () {

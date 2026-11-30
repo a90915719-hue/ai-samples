@@ -36,6 +36,7 @@
   <symbol id="pa" viewBox="0 0 24 24"><path d="M7.4 5h3v14h-3zM13.6 5h3v14h-3z"/></symbol>
   <symbol id="ck" viewBox="0 0 16 16"><path d="M2.6 8.4 6.2 12l7.2-8"/></symbol>
   <symbol id="inf" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.4" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M8 7.2v4M8 4.9v.6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+  <symbol id="spk" viewBox="0 0 24 24"><path d="M4 9.4h3.3L12 5.2v13.6L7.3 14.6H4z"/><path d="M15.6 8.7a4.9 4.9 0 0 1 0 6.6M18.4 6a8.6 8.6 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
   <symbol id="bag" viewBox="0 0 24 24"><path d="M5.6 8.2h12.8l-1.1 11.4a1.4 1.4 0 0 1-1.4 1.3H8.1a1.4 1.4 0 0 1-1.4-1.3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 8.2V6.6a3 3 0 0 1 6 0v1.6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
   <symbol id="lock" viewBox="0 0 16 16"><rect x="3.2" y="7" width="9.6" height="7" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M5.6 7V5.4a2.4 2.4 0 0 1 4.8 0V7" fill="none" stroke="currentColor" stroke-width="1.2"/></symbol>
 </svg>
@@ -91,8 +92,16 @@
           <canvas class="dust" id="heroDust" aria-hidden="true"></canvas>
           <span class="sheen" aria-hidden="true"></span>
           <span class="glare" id="heroGlare" aria-hidden="true"></span>
-          <p class="speech speech--dog">안녕, 나는 하키야!<em aria-hidden="true">🐾</em></p>
-          <p class="speech speech--cat">나는 양양이야!<em aria-hidden="true">🐾</em></p>
+          <button type="button" class="speech speech--dog" data-sound="assets/audio/haki-bark.mp3" aria-label="하키의 인사. 누르면 멍멍 소리와 함께 인사해요" aria-pressed="false">
+            <span class="speech__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#spk"/></svg></span>
+            <span class="speech__txt">안녕, 나는 하키야!</span>
+            <span class="speech__tag" aria-hidden="true">멍멍</span>
+          </button>
+          <button type="button" class="speech speech--cat" data-sound="assets/audio/yang-meow.mp3" aria-label="양양이의 인사. 누르면 야옹 소리와 함께 인사해요" aria-pressed="false">
+            <span class="speech__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#spk"/></svg></span>
+            <span class="speech__txt">나는 양양이야!</span>
+            <span class="speech__tag" aria-hidden="true">야옹</span>
+          </button>
         </div>
       </div>
       <p class="hero-cap"><span>하키와 양양</span>제주 · 스튜디오 촬영</p>
@@ -210,6 +219,23 @@
 
     <div class="rooms">
       <article class="room rv">
+        <div class="room-gallery">
+          <button type="button" class="room-shot room-shot--main" data-shot="assets/img/room-food-1.jpg" data-cap="사료 · 간식 1">
+            <img src="assets/img/room-food-1.jpg" width="900" height="1125" loading="lazy" alt="도자기 그릇에 담긴 프리미엄 사료와 동결건조 간식">
+          </button>
+          <div class="room-thumbs">
+            <button type="button" class="room-shot" data-shot="assets/img/room-food-2.jpg" data-cap="사료 · 간식 2">
+              <img src="assets/img/room-food-2.jpg" width="700" height="700" loading="lazy" alt="돌 상판 위 작은 그릇에 담아 놓은 건조 간식과 육포">
+            </button>
+            <button type="button" class="room-shot" data-shot="assets/img/room-food-3.jpg" data-cap="사료 · 간식 3">
+              <img src="assets/img/room-food-3.jpg" width="700" height="700" loading="lazy" alt="동결건조 간식과 알갱이 사료를 담은 그릇을 가까이서">
+            </button>
+            <button type="button" class="room-shot" data-shot="assets/img/room-food-4.jpg" data-cap="사료 · 간식 4">
+              <img src="assets/img/room-food-4.jpg" width="700" height="700" loading="lazy" alt="말린 생선 간식과 육포를 담은 접시를 가까이서">
+            </button>
+          </div>
+        </div>
+
         <p class="no">01</p>
         <h3>사료 · 간식</h3>
         <p class="en">Food &amp; Treat</p>
@@ -223,6 +249,23 @@
       </article>
 
       <article class="room rv" style="--d:.06s">
+        <div class="room-gallery">
+          <button type="button" class="room-shot room-shot--main" data-shot="assets/img/room-wear-1.jpg" data-cap="의류 · 하네스 1">
+            <img src="assets/img/room-wear-1.jpg" width="900" height="1125" loading="lazy" alt="나무 옷걸이에 걸린 크림색 니트 강아지 옷과 가죽 하네스">
+          </button>
+          <div class="room-thumbs">
+            <button type="button" class="room-shot" data-shot="assets/img/room-wear-2.jpg" data-cap="의류 · 하네스 2">
+              <img src="assets/img/room-wear-2.jpg" width="700" height="700" loading="lazy" alt="베이지 니트 옷과 가죽 하네스, 밧줄 목줄을 린넨 위에 놓은 모습">
+            </button>
+            <button type="button" class="room-shot" data-shot="assets/img/room-wear-3.jpg" data-cap="의류 · 하네스 3">
+              <img src="assets/img/room-wear-3.jpg" width="700" height="700" loading="lazy" alt="케이블 니트 강아지 옷의 짜임을 가까이서">
+            </button>
+            <button type="button" class="room-shot" data-shot="assets/img/room-wear-4.jpg" data-cap="의류 · 하네스 4">
+              <img src="assets/img/room-wear-4.jpg" width="700" height="700" loading="lazy" alt="가죽 하네스의 버클과 봉제선을 가까이서">
+            </button>
+          </div>
+        </div>
+
         <p class="no">02</p>
         <h3>의류 · 하네스</h3>
         <p class="en">Wear &amp; Harness</p>
@@ -236,6 +279,23 @@
       </article>
 
       <article class="room rv" style="--d:.12s">
+        <div class="room-gallery">
+          <button type="button" class="room-shot room-shot--main" data-shot="assets/img/room-toy-1.jpg" data-cap="장난감 1">
+            <img src="assets/img/room-toy-1.jpg" width="900" height="1125" loading="lazy" alt="린넨 천 위에 놓인 원목 장난감과 밧줄 매듭 장난감">
+          </button>
+          <div class="room-thumbs">
+            <button type="button" class="room-shot" data-shot="assets/img/room-toy-2.jpg" data-cap="장난감 2">
+              <img src="assets/img/room-toy-2.jpg" width="700" height="700" loading="lazy" alt="울 펠트 뼈 장난감과 원목 공, 밧줄 장난감">
+            </button>
+            <button type="button" class="room-shot" data-shot="assets/img/room-toy-3.jpg" data-cap="장난감 3">
+              <img src="assets/img/room-toy-3.jpg" width="700" height="700" loading="lazy" alt="원목 장난감과 밧줄 매듭 장난감을 가까이서">
+            </button>
+            <button type="button" class="room-shot" data-shot="assets/img/room-toy-4.jpg" data-cap="장난감 4">
+              <img src="assets/img/room-toy-4.jpg" width="700" height="700" loading="lazy" alt="울 펠트 뼈 장난감의 질감을 가까이서">
+            </button>
+          </div>
+        </div>
+
         <p class="no">03</p>
         <h3>장난감</h3>
         <p class="en">Toys</p>
@@ -249,6 +309,23 @@
       </article>
 
       <article class="room rv" style="--d:.18s">
+        <div class="room-gallery">
+          <button type="button" class="room-shot room-shot--main" data-shot="assets/img/room-living-1.jpg" data-cap="리빙 1">
+            <img src="assets/img/room-living-1.jpg" width="900" height="1125" loading="lazy" alt="햇살 드는 거실에 놓인 린넨 소재의 반려동물 방석">
+          </button>
+          <div class="room-thumbs">
+            <button type="button" class="room-shot" data-shot="assets/img/room-living-2.jpg" data-cap="리빙 2">
+              <img src="assets/img/room-living-2.jpg" width="700" height="700" loading="lazy" alt="창가의 크림색 반려동물 침대와 원목 식기대">
+            </button>
+            <button type="button" class="room-shot" data-shot="assets/img/room-living-3.jpg" data-cap="리빙 3">
+              <img src="assets/img/room-living-3.jpg" width="700" height="700" loading="lazy" alt="린넨 방석의 모서리와 쿠션을 가까이서">
+            </button>
+            <button type="button" class="room-shot" data-shot="assets/img/room-living-4.jpg" data-cap="리빙 4">
+              <img src="assets/img/room-living-4.jpg" width="700" height="700" loading="lazy" alt="원목 식기대 위 도자기 물 · 사료 그릇을 가까이서">
+            </button>
+          </div>
+        </div>
+
         <p class="no">04</p>
         <h3>리빙</h3>
         <p class="en">Living</p>
@@ -329,7 +406,7 @@
 
       <article class="reel">
         <div class="card">
-          <img src="assets/img/reel-memory.jpg" width="720" height="1280" loading="lazy" alt="노을 하늘을 부드럽게 흐린 세로 이미지">
+          <img src="assets/img/reel-memory.jpg" width="720" height="1280" loading="lazy" alt="제주 바다 노을을 나란히 바라보는 하키와 양양의 뒷모습">
           <span class="badge">영상 링크 연결 예정</span>
           <button type="button" class="hit" data-video="" data-title="기억을 담는 영상" data-cta="#memorial" data-cta-label="장례 · 추모 안내" aria-label="기억을 담는 영상 열기 — 링크 준비 중"><span class="play" aria-hidden="true"><svg><use href="#pl"/></svg></span></button>
           <div class="txt">
@@ -627,5 +704,13 @@
 </div>
 
 <script src="assets/site.js" defer></script>
+
+<div class="shotbox" id="shotbox" role="dialog" aria-modal="true" aria-label="사진 크게 보기" aria-hidden="true">
+  <button type="button" class="x" id="shotboxX" aria-label="닫기">×</button>
+  <figure>
+    <img id="shotboxImg" src="" alt="">
+    <figcaption id="shotboxCap"></figcaption>
+  </figure>
+</div>
 </body>
 </html>
