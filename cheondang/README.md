@@ -11,7 +11,7 @@ GitHub Pages로 열리는 정적 사이트이며, 빌드 과정 없이 HTML 한 
 index.html            페이지 전체 (글은 모두 이 파일 안에 있습니다)
 assets/site.css       디자인
 assets/site.js        음성 재생 · 숏폼 카드 · 문의 문장 만들기
-assets/img/           사진 (하키와 양양, 안내 비서 지우)
+assets/img/           사진 (하키와 양양, 안내하는 윤주)
 assets/audio/         음성 안내 mp3 3편
 ```
 
@@ -71,7 +71,7 @@ var SITE = { instagram: 'https://www.instagram.com/____________/' };
 ### 6. 소리 출처
 
 - 말풍선 소리 `assets/audio/haki-bark.mp3`, `yang-meow.mp3` — 효과음은 Mixkit(Mixkit License, 무료·출처 표기 불필요),
-  인사말 음성은 edge-tts(ko-KR-SunHiNeural)로 만들었습니다. 지우의 안내 음성과는 겹치지 않게 서로 멈춥니다.
+  인사말 음성은 edge-tts(ko-KR-SunHiNeural)로 만들었습니다. 윤주의 안내 음성과는 겹치지 않게 서로 멈춥니다.
 - 방 사진 `assets/img/room-*.jpg` — `images` 명령으로 생성한 스튜디오 컷이며, 3·4번 컷은 1·2번 컷을 잘라 만든 상세 컷입니다.
 
 ## 원칙

@@ -70,7 +70,7 @@
   <a href="#showroom"><span>03</span>쇼룸 · 네 개의 방</a>
   <a href="#reels"><span>04</span>숏폼 룩북</a>
   <a href="#memorial"><span>05</span>무지개다리</a>
-  <a href="#guide"><span>06</span>안내 비서 지우</a>
+  <a href="#guide"><span>06</span>안내 · 윤주</a>
   <a href="#contact"><span>07</span>촬영 문의</a>
 </div>
 
@@ -83,6 +83,15 @@
       <p class="eyebrow">Cheondang <span class="ko">펫 아틀리에 · 포토 스튜디오</span></p>
       <h1><span class="l1">천당 가고,</span><br><span class="l2">천당 가게.</span></h1>
       <p class="sub">고양이는 천당으로 가고,<br>강아지는 천당 같은 집에서 삽니다.</p>
+
+      <button type="button" class="hero-guide" data-audio="assets/audio/guide-intro.mp3?v=1130" data-title="천당 가고 · 천당 가게 안내" data-sub="윤주 · 60초" aria-label="윤주의 음성 안내 듣기. 눌러서 안내를 들어 보세요" aria-pressed="false">
+        <img class="hero-guide__ph" src="assets/img/guide-thumb.jpg" width="112" height="112" alt="천당 가고 천당 가게의 윤주">
+        <span class="hero-guide__t">
+          <b>윤주의 음성 안내 듣기</b>
+          <span>안녕하세요, 천당 가게 윤주입니다 · 60초</span>
+        </span>
+        <span class="hero-guide__play" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#pl"/></svg></span>
+      </button>
     </div>
 
     <div class="hero-art" id="heroArt">
@@ -92,15 +101,19 @@
           <canvas class="dust" id="heroDust" aria-hidden="true"></canvas>
           <span class="sheen" aria-hidden="true"></span>
           <span class="glare" id="heroGlare" aria-hidden="true"></span>
-          <button type="button" class="speech speech--dog" data-sound="assets/audio/haki-bark.mp3" aria-label="하키의 인사. 누르면 멍멍 소리와 함께 인사해요" aria-pressed="false">
+          <button type="button" class="speech speech--dog" data-sound="assets/audio/haki-bark.mp3?v=1130" aria-label="하키의 인사. 누르면 멍멍 소리와 함께 인사해요" aria-pressed="false">
             <span class="speech__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#spk"/></svg></span>
-            <span class="speech__txt">안녕, 나는 하키야!</span>
-            <span class="speech__tag" aria-hidden="true">멍멍</span>
+            <span class="speech__body">
+              <span class="speech__txt">안녕, 나는 하키야!</span>
+              <span class="speech__cue" aria-hidden="true">멍멍 · 눌러 보세요 <svg viewBox="0 0 24 24"><use href="#pl"/></svg></span>
+            </span>
           </button>
           <button type="button" class="speech speech--cat" data-sound="assets/audio/yang-meow.mp3" aria-label="양양이의 인사. 누르면 야옹 소리와 함께 인사해요" aria-pressed="false">
             <span class="speech__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#spk"/></svg></span>
-            <span class="speech__txt">나는 양양이야!</span>
-            <span class="speech__tag" aria-hidden="true">야옹</span>
+            <span class="speech__body">
+              <span class="speech__txt">나는 양양이야!</span>
+              <span class="speech__cue" aria-hidden="true">야옹 · 눌러 보세요 <svg viewBox="0 0 24 24"><use href="#pl"/></svg></span>
+            </span>
           </button>
         </div>
       </div>
@@ -108,12 +121,10 @@
     </div>
 
     <div class="hero-foot">
-      <p class="phil">반려동물이 천당 가는 날까지, <b>가장 좋은 것만</b> 누리게 해 주고 싶은 마음.<br>그래서 사진으로 하루를 남기고, 직접 써 본 것만 골라 놓습니다.</p>
+      <p class="phil">반려동물이 천당 가는 날까지, <b>가장 좋은 것만</b> 누리게 해 주고 싶은 마음.<br>가족처럼 생각했던 아이가 곁을 떠나 하늘나라로 가게 된다면, 그 마지막 길까지 끝까지 책임져 주고 싶습니다.<br>그래서 사진으로 하루를 남기고, 직접 써 본 것만 골라 놓습니다.</p>
 
       <div class="hero-acts">
-        <button type="button" class="btn btn--ink" data-audio="assets/audio/guide-intro.mp3" data-title="브랜드 · 쇼룸 안내" data-sub="지우 · 40초" aria-pressed="false">
-          <svg aria-hidden="true"><use href="#pl"/></svg> 지우의 안내 듣기 · 40초
-        </button>
+        <a class="btn btn--ink" href="#contact">촬영 문의 <svg aria-hidden="true"><use href="#ar"/></svg></a>
         <a class="btn btn--line" href="#showroom">쇼룸 둘러보기 <svg aria-hidden="true"><use href="#ar"/></svg></a>
       </div>
 
@@ -169,7 +180,7 @@
         <p class="eyebrow">02 — Mascot <span class="ko">마스코트</span></p>
         <h2 style="margin-top:16px">제주에서 가장 순한 얼굴,<br><em>하키</em>.</h2>
       </div>
-      <p class="lead rv" style="--d:.08s">하키는 제주에서 사는 하얀 아이입니다. 크림색 조끼를 입고 앉으면 카메라를 먼저 알아봅니다. 옆에는 늘 고양이 <b>양양</b>이 한 걸음 뒤에 앉습니다. 하키가 먼저 자리를 잡고, 양양이 그 옆에 앉아요. 두 아이가 나란히 앉아 주는 날은 하루의 운이 다한 날입니다.</p>
+      <p class="lead rv" style="--d:.08s">하키는 한때 길에 버려졌던 아이입니다. 윤주가 가족으로 맞아들여, 지금은 제주에서 하얀 털을 말리며 삽니다. 크림색 조끼를 입고 앉으면 카메라를 먼저 알아봅니다. 옆에는 늘 고양이 <b>양양</b>이 한 걸음 뒤에 앉습니다. 하키가 먼저 자리를 잡고, 양양이 그 옆에 앉아요. 두 아이가 나란히 앉아 주는 날은 하루의 운이 다한 날입니다.</p>
     </div>
 
     <div class="haki-grid">
@@ -194,11 +205,12 @@
     <div class="haki-txt">
       <div class="rv">
         <p class="haki-quote">“잘 찍은 사진 한 장은,<br>그날의 공기까지 남깁니다.”</p>
-        <p class="muted" style="font-size:14px;line-height:1.9">사진작가는 두 아이의 이름을 부르며 기다립니다. 억지로 앉히지 않고, 아이가 편한 자리를 찾을 때까지. 하키는 먼저 웃어 주고, 양양은 그 옆에서 조금 늦게 표정을 만듭니다. 그래서 이 사진들에는 두 친구의 진짜 얼굴이 남아 있습니다.</p>
+        <p class="muted" style="font-size:14px;line-height:1.9">버려졌던 아이가 가족이 되는 일은, 이름을 불러 주는 데서 시작됐습니다. 윤주는 두 아이의 이름을 부르며 기다립니다. 억지로 앉히지 않고, 아이가 편한 자리를 찾을 때까지. 이제 하키는 먼저 웃어 주고, 양양은 그 옆에서 조금 늦게 표정을 만듭니다. 그래서 이 사진들에는 두 친구의 진짜 얼굴이 남아 있습니다.</p>
       </div>
       <dl class="haki-meta rv" style="--d:.08s">
         <div><dt>Subject</dt><dd>하키 · 양양 (고양이)</dd></div>
         <div><dt>Place</dt><dd>제주, 스튜디오와 바닷가</dd></div>
+        <div><dt>Story</dt><dd>하키는 유기견 출신, 윤주 가족의 첫 아이입니다.</dd></div>
         <div><dt>Photo</dt><dd>천당 가게 스튜디오 촬영본</dd></div>
         <div><dt>Note</dt><dd>모든 사진은 실제 촬영본이며, 보정한 원본만 사용합니다.</dd></div>
       </dl>
@@ -433,38 +445,38 @@
   <div class="wrap">
     <div class="head">
       <div class="t rv">
-        <p class="eyebrow">05 — Guide <span class="ko">안내 비서</span></p>
-        <h2 style="margin-top:16px">지우에게<br><em>물어보세요</em>.</h2>
+        <p class="eyebrow">05 — Guide <span class="ko">안내 · 윤주</span></p>
+        <h2 style="margin-top:16px">윤주에게<br><em>물어보세요</em>.</h2>
       </div>
       <p class="lead rv" style="--d:.08s">브랜드와 쇼룸 이야기, 그리고 아이를 보내는 날의 순서까지. 버튼을 누르면 목소리로 차분히 안내합니다. 필요한 부분만 골라 들으셔도 됩니다.</p>
     </div>
 
     <div class="guide-card rv">
       <div class="guide-photo">
-        <img src="assets/img/guide-jieun.jpg" width="900" height="1200" loading="lazy" alt="크림색 니트를 입고 부드럽게 미소 짓는 천당 가게의 안내 비서 지우">
+        <img src="assets/img/guide-jieun.jpg" width="900" height="1200" loading="lazy" alt="크림색 니트를 입고 부드럽게 미소 짓는 천당 가게의 윤주">
         <span class="badge"><i aria-hidden="true"></i>음성 안내 3편</span>
       </div>
       <div class="guide-body">
         <p class="eyebrow" style="font-size:11px">Voice guide</p>
-        <div class="guide-name"><h3>지우</h3><span>AI guide</span></div>
-        <p>천당 가고 천당 가게의 안내를 맡은 지우입니다. 사진과 큐레이션 이야기, 그리고 아이를 보내는 날의 순서를 차분히 안내합니다. 버튼을 누르면 바로 들으실 수 있습니다.</p>
+        <div class="guide-name"><h3>윤주</h3><span>Cheondang host</span></div>
+        <p>안녕하세요, 천당 가고 천당 가게의 윤주입니다. 유기견이었던 하키를 가족으로 맞아들여 함께 살아가고 있습니다. 사진과 큐레이션 이야기, 그리고 아이를 보내는 날의 순서를 차분히 안내합니다. 버튼을 누르면 바로 들으실 수 있습니다.</p>
 
         <div class="topics">
-          <button type="button" class="topic" data-audio="assets/audio/guide-intro.mp3" data-title="브랜드 · 쇼룸 안내" data-sub="지우 · 40초" aria-pressed="false">
+          <button type="button" class="topic" data-audio="assets/audio/guide-intro.mp3?v=1130" data-title="브랜드 · 쇼룸 안내" data-sub="윤주 · 60초" aria-pressed="false">
             <span class="ic" aria-hidden="true"><svg><use href="#pl"/></svg></span>
-            <span class="tx"><b>브랜드 · 쇼룸 안내</b><span>하키와 네 개의 방, 큐레이션 기준 · 40초</span></span>
+            <span class="tx"><b>브랜드 · 쇼룸 안내</b><span>하키와 네 개의 방, 큐레이션 기준 · 60초</span></span>
             <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
           </button>
 
-          <button type="button" class="topic" data-audio="assets/audio/guide-last.mp3" data-title="임종 직후, 먼저 할 일" data-sub="지우 · 55초" aria-pressed="false">
+          <button type="button" class="topic" data-audio="assets/audio/guide-last.mp3?v=1130" data-title="임종 직후, 먼저 할 일" data-sub="윤주 · 50초" aria-pressed="false">
             <span class="ic" aria-hidden="true"><svg><use href="#pl"/></svg></span>
-            <span class="tx"><b>임종 직후, 먼저 할 일</b><span>수습과 보관, 업체 확인 순서 · 55초</span></span>
+            <span class="tx"><b>임종 직후, 먼저 할 일</b><span>수습과 보관, 업체 확인 순서 · 50초</span></span>
             <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
           </button>
 
-          <button type="button" class="topic" data-audio="assets/audio/guide-rite.mp3" data-title="장례 · 추모 절차" data-sub="지우 · 44초" aria-pressed="false">
+          <button type="button" class="topic" data-audio="assets/audio/guide-rite.mp3?v=1130" data-title="장례 · 추모 절차" data-sub="윤주 · 40초" aria-pressed="false">
             <span class="ic" aria-hidden="true"><svg><use href="#pl"/></svg></span>
-            <span class="tx"><b>장례 · 추모 절차</b><span>염습 · 화장 · 봉안 · 기억 · 44초</span></span>
+            <span class="tx"><b>장례 · 추모 절차</b><span>염습 · 화장 · 봉안 · 기억 · 40초</span></span>
             <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
           </button>
         </div>
@@ -487,7 +499,7 @@
         <p class="eyebrow">06 — Memorial <span class="ko">무지개다리</span></p>
         <h2 style="margin-top:16px">마지막 배웅을<br><em>준비하는 순서</em>.</h2>
       </div>
-      <p class="lead rv" style="--d:.08s">이별은 늘 갑작스럽습니다. 그날이 오기 전에 순서만 알아 두어도 마음이 조금 덜 급해집니다. 아래 다섯 단계는 법과 공식 안내에 근거해 정리한 일반 정보입니다.</p>
+      <p class="lead rv" style="--d:.08s">가족처럼 생각했던 아이가 내 곁을 떠나 하늘나라로 가게 된다면, 그 마지막 길까지 끝까지 책임져 주는 게 맞지 않겠습니까. 이별은 늘 갑작스럽습니다. 그날이 오기 전에 순서만 알아 두어도 마음이 조금 덜 급해집니다. 아래 다섯 단계는 법과 공식 안내에 근거해 정리한 일반 정보입니다.</p>
     </div>
 
     <div class="steps">
@@ -559,11 +571,11 @@
         </div>
 
         <div class="memo-voice">
-          <img src="assets/img/guide-thumb.jpg" width="320" height="320" loading="lazy" alt="안내 비서 지우의 얼굴">
-          <div class="t"><b>이 순서를 목소리로 듣기</b><span>지우가 두 번에 나누어 안내합니다</span></div>
+          <img src="assets/img/guide-thumb.jpg" width="320" height="320" loading="lazy" alt="천당 가게 윤주의 얼굴">
+          <div class="t"><b>이 순서를 목소리로 듣기</b><span>윤주가 두 번에 나누어 안내합니다</span></div>
           <div class="memo-voice-btns">
-            <button type="button" class="mini" data-audio="assets/audio/guide-last.mp3" data-title="임종 직후, 먼저 할 일" data-sub="지우 · 55초" aria-pressed="false"><svg aria-hidden="true"><use href="#pl"/></svg>임종 직후</button>
-            <button type="button" class="mini" data-audio="assets/audio/guide-rite.mp3" data-title="장례 · 추모 절차" data-sub="지우 · 44초" aria-pressed="false"><svg aria-hidden="true"><use href="#pl"/></svg>장례 절차</button>
+            <button type="button" class="mini" data-audio="assets/audio/guide-last.mp3?v=1130" data-title="임종 직후, 먼저 할 일" data-sub="윤주 · 50초" aria-pressed="false"><svg aria-hidden="true"><use href="#pl"/></svg>임종 직후</button>
+            <button type="button" class="mini" data-audio="assets/audio/guide-rite.mp3?v=1130" data-title="장례 · 추모 절차" data-sub="윤주 · 40초" aria-pressed="false"><svg aria-hidden="true"><use href="#pl"/></svg>장례 절차</button>
           </div>
         </div>
 
@@ -682,7 +694,7 @@
   <img src="assets/img/guide-thumb.jpg" width="320" height="320" alt="">
   <div class="m">
     <b id="dockTitle">안내</b>
-    <div class="tm"><span id="dockTime">0:00 / 0:00</span><span>지우 · AI 안내</span></div>
+    <div class="tm"><span id="dockTime">0:00 / 0:00</span><span>윤주 · 음성 안내</span></div>
   </div>
   <button type="button" class="pp" id="dockPp" aria-label="일시정지"><svg aria-hidden="true"><use href="#pa"/></svg></button>
   <button type="button" class="close2" id="dockClose" aria-label="재생기 닫기">×</button>

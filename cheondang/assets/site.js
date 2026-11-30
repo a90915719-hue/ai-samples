@@ -179,7 +179,7 @@
 
   /* ---------- pet voices (하키 · 양양) ----------
      말풍선을 누르면 멍멍 / 야옹 + 인사가 재생됩니다.
-     지우의 안내 음성과는 절대 겹치지 않도록 서로 멈춰 줍니다. */
+     윤주의 안내 음성과는 절대 겹치지 않도록 서로 멈춰 줍니다. */
   var petBtns = $$('[data-sound]');
   var petPlayers = {};
   var petNow = null;
@@ -237,7 +237,7 @@
     var el = petPlayers[src];
     if (!el) return;
     btn.addEventListener('click', function () {
-      stopGuide();                   /* 지우 안내 음성이 재생 중이면 먼저 멈춤 */
+      stopGuide();                   /* 윤주 안내 음성이 재생 중이면 먼저 멈춤 */
       Object.keys(petPlayers).forEach(function (k) {
         var o = petPlayers[k];
         if (o === el) return;
