@@ -1,5 +1,5 @@
 /* ============================================================
-   천당 가고 · 천당 가게 — site.js
+   천당 가고 · 천당 가개 — site.js
    채우는 곳: 아래 SITE 값만 바꾸면 링크가 연결됩니다.
    ============================================================ */
 (function () {
@@ -527,7 +527,7 @@
         return;
       }
 
-      var lines = ['[천당 가고 · 천당 가게 — 촬영 문의]'];
+      var lines = ['[천당 가고 · 천당 가개 — 촬영 문의]'];
       if (name) lines.push('성함: ' + name);
       if (pet) lines.push('아이: ' + pet);
       lines.push('원하는 촬영: ' + kind);
@@ -536,7 +536,7 @@
         lines.push(note);
       }
       lines.push('');
-      lines.push('— 천당 가고 · 천당 가게 홈페이지에서 작성');
+      lines.push('— 천당 가고 · 천당 가개 홈페이지에서 작성');
 
       if (outText) outText.value = lines.join('\n');
       if (outBox) outBox.classList.add('on');
