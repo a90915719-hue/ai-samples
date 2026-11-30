@@ -54,6 +54,26 @@ var SITE = { instagram: 'https://www.instagram.com/____________/' };
 같은 파일 이름으로 `assets/img/`, `assets/audio/`에 넣으면 그대로 바뀝니다.
 사진은 세로 4:5(1100×1375) 또는 9:16(720×1280), 음성은 mp3를 권장합니다.
 
+### 5. 쇼룸 사진 규칙
+
+네 개의 방은 각각 사진 4장으로 채웁니다 — 대표 컷 1장(4:3) + 작은 컷 3장(1:1).
+
+```html
+<button type="button" class="room-shot room-shot--main"
+        data-shot="assets/img/room-food-1.jpg" data-cap="사료 · 간식 1">
+  <img src="assets/img/room-food-1.jpg" width="900" height="1125" loading="lazy" alt="…">
+</button>
+```
+
+사진을 누르면 `#shotbox` 확대 보기가 열립니다. 파일 이름 `room-{food|wear|toy|living}-{1..4}.jpg`를 그대로 두면
+사진만 바꿔 넣어도 됩니다.
+
+### 6. 소리 출처
+
+- 말풍선 소리 `assets/audio/haki-bark.mp3`, `yang-meow.mp3` — 효과음은 Mixkit(Mixkit License, 무료·출처 표기 불필요),
+  인사말 음성은 edge-tts(ko-KR-SunHiNeural)로 만들었습니다. 지우의 안내 음성과는 겹치지 않게 서로 멈춥니다.
+- 방 사진 `assets/img/room-*.jpg` — `images` 명령으로 생성한 스튜디오 컷이며, 3·4번 컷은 1·2번 컷을 잘라 만든 상세 컷입니다.
+
 ## 원칙
 
 - 판매하지 않는 상품의 가격·후기를 표시하지 않습니다.
