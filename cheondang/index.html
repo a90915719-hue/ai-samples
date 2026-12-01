@@ -1,6 +1,43 @@
 <!doctype html>
 <html lang="ko">
 <head>
+<!-- Google Analytics 4 (GA4) 시작 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SYRXF8BF1V"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-SYRXF8BF1V');
+/* GA4 간단 이벤트: 전화·문자 클릭, 카카오톡, 상담 폼 제출, 신청/상담 버튼 */
+(function(){
+  try{
+    function ga(name, params){ try{ if(typeof gtag === 'function'){ gtag('event', name, params || {}); } }catch(e){} }
+    function label(el){ return ((el.getAttribute('aria-label') || el.textContent || '') + '').replace(/\s+/g,' ').trim().slice(0,80); }
+    document.addEventListener('click', function(e){
+      var el = e.target;
+      if(!el || !el.closest) return;
+      var a = el.closest('a[href]');
+      if(a){
+        var href = (a.getAttribute('href') || '').toLowerCase();
+        if(href.indexOf('tel:') === 0){ ga('tel_click', {link_url: href}); return; }
+        if(href.indexOf('sms:') === 0){ ga('sms_click', {link_url: href}); return; }
+        if(href.indexOf('kakao') > -1){ ga('kakao_click', {link_url: href}); return; }
+      }
+      var btn = el.closest('button,[onclick]');
+      if(btn){
+        var oc = btn.getAttribute('onclick') || '';
+        if(oc.indexOf('openPaymentModal') > -1){ ga('apply_click', {label: label(btn)}); return; }
+        if(oc.indexOf('selectAndChat') > -1){ ga('chat_click', {label: label(btn)}); return; }
+      }
+    }, true);
+    document.addEventListener('submit', function(e){
+      var f = e.target;
+      ga('form_submit', {form_id: (f && (f.id || f.getAttribute('name'))) || 'unknown'});
+    }, true);
+  }catch(e){}
+})();
+</script>
+<!-- Google Analytics 4 (GA4) 끝 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>🐱 천당 가고 · 🐶 천당 가개 — 반려동물 사진 스튜디오 & 펫 부티크</title>
